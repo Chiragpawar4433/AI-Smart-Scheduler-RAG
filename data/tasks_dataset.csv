@@ -1,0 +1,11 @@
+task_name,duration,priority,energy_level
+Email review,30,low,low
+Project coding,120,high,high
+Team meeting,60,medium,medium
+Write documentation,90,medium,medium
+Code debugging,120,high,high
+Daily standup,15,low,low
+Client presentation prep,90,high,high
+Research new tools,60,medium,medium
+Update project tracker,30,low,low
+System design work,120,high,high

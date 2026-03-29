@@ -1,0 +1,36 @@
+[
+  {
+    "timestamp": "2026-03-28T23:32:17.416560",
+    "tasks": [
+      {
+        "task_name": "luch",
+        "duration": 30
+      },
+      {
+        "task_name": "play",
+        "duration": 90
+      },
+      {
+        "task_name": "dinner",
+        "duration": 120
+      }
+    ],
+    "schedule": [
+      {
+        "start": "07:00",
+        "end": "07:30",
+        "task": "luch"
+      },
+      {
+        "start": "07:30",
+        "end": "09:00",
+        "task": "play"
+      },
+      {
+        "start": "18:00",
+        "end": "20:00",
+        "task": "dinner"
+      }
+    ]
+  }
+]

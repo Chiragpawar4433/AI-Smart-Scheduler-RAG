@@ -1,0 +1,12 @@
+streamlit
+groq
+whisper
+langchain
+chromadb
+sentence-transformers
+pandas
+numpy
+streamlit-calendar
+python-dotenv
+SpeechRecognition 
+pyaudio
